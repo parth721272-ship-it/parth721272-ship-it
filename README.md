@@ -1,92 +1,120 @@
 # Parth Patel
 
-## Aspiring Data Analyst | Power BI | Excel | SQL | Python
+**Aspiring Data Analyst | Power BI | Excel | SQL | Python**
 
 Surat, Gujarat, India
 
-I am an aspiring Data Analyst with a background in Internal Audit, Inventory Management, and Business Operations.
+I am building a career in data analytics, combining my background in internal audit, inventory management, and business operations with practical skills in data preparation, analysis, visualization, and reporting.
 
-I enjoy exploring data, identifying patterns, building interactive dashboards, and communicating business information through clear reports.
+I use this GitHub profile to document hands-on projects, analytical practice, and continuous learning.
 
-## About Me
+---
 
-- Interested in Data Analytics and Business Intelligence
-- Background in internal audit and operational management
-- Building practical projects with Power BI, Excel, SQL, and Python
-- Focused on strengthening analytical thinking, data preparation, and reporting skills
-- Career goal: grow into a Data Analyst role
+## Portfolio Highlights
+
+These projects demonstrate practical work across business intelligence, reporting, and Python-based analysis.
+
+### Power BI & Business Intelligence
+
+| Project | Focus | Repository |
+|---|---|---|
+| Olist Brazilian E-Commerce Analysis | E-commerce sales, geography, payment methods, customer reviews | [View project](https://github.com/parth721272-ship-it/Power-BI-Olist-Ecommerce-Analysis) |
+| Hospital Patient Analytics | Patient volume, admissions, billing, conditions, insurance | [View project](https://github.com/parth721272-ship-it/Power-BI-Hospital-Analytics) |
+| HR Analytics Dashboard | Workforce overview, attrition, compensation | [View project](https://github.com/parth721272-ship-it/Power-BI-HR-Analytics) |
+| Regional Sales Analysis | SQL analysis and regional sales reporting | [View project](https://github.com/parth721272-ship-it/Regional-Sales-Analysis) |
+
+### Python Data Analysis
+
+| Project | Focus | Repository |
+|---|---|---|
+| Sales Data Analyzer | Data exploration, cleaning, aggregation, statistics, visualization | [View project](https://github.com/parth721272-ship-it/Python-Sales-Data-Analyzer) |
+| COVID-19 Global Data Analysis | Practice dataset generation, EDA, statistical analysis, visualization | [View project](https://github.com/parth721272-ship-it/Python-COVID-19-Data-Analysis) |
+
+---
 
 ## Technical Skills
 
-| Area | Skills |
+| Category | Tools and Concepts |
 |---|---|
-| Business Intelligence | Power BI, Power Query, dashboard design |
-| Spreadsheet Analysis | Microsoft Excel, PivotTables, formulas, data cleaning |
-| Programming | Python, pandas, NumPy |
+| Business Intelligence | Power BI, Power Query, interactive dashboards, KPI reporting |
+| Spreadsheets | Microsoft Excel, formulas, PivotTables, data cleaning |
+| Programming | Python, pandas, NumPy, Matplotlib, Seaborn |
 | Databases | SQL, MySQL |
-| Analysis | Exploratory data analysis, KPI reporting, data visualization |
-| Business | Reporting, operational analysis, internal controls |
+| Analytics | Exploratory data analysis, descriptive statistics, data visualization |
+| Business | Internal audit, operational reporting, inventory processes, internal controls |
 
-## Featured Projects
+---
 
-### 1. [Olist Brazilian E-Commerce Analysis](https://github.com/parth721272-ship-it/Power-BI-Olist-Ecommerce-Analysis)
+## Project Repository Directory
 
-**Tools:** Power BI, Power Query
+A categorized index of my learning and practical work.
 
-- Explores e-commerce sales, geographic patterns, payment methods, and customer reviews.
-- Presents the analysis across three interactive dashboard pages.
+### Power BI
+- [Olist E-Commerce Analysis](https://github.com/parth721272-ship-it/Power-BI-Olist-Ecommerce-Analysis)
+- [Hospital Analytics](https://github.com/parth721272-ship-it/Power-BI-Hospital-Analytics)
+- [HR Analytics](https://github.com/parth721272-ship-it/Power-BI-HR-Analytics)
+- [Advanced Report Building](https://github.com/parth721272-ship-it/Power-BI-Advanced-Report-Building)
+- [Practical Report 1](https://github.com/parth721272-ship-it/Power-BI-Practical-Report-1)
+- [Final Exam Project](https://github.com/parth721272-ship-it/Power-BI-Final-Exam-Project)
+- [Regional Sales Analysis](https://github.com/parth721272-ship-it/Regional-Sales-Analysis)
 
-### 2. [Hospital Patient Analytics Dashboard](https://github.com/parth721272-ship-it/Power-BI-Hospital-Analytics)
+### Excel
+- [Data Intelligence Dashboard](https://github.com/parth721272-ship-it/Excel-Data-Intelligence-Dashboard)
+- [Spotify Dashboard](https://github.com/parth721272-ship-it/Excel-Spotify-Dashboard)
+- [Data Analysis Project](https://github.com/parth721272-ship-it/Excel-Data-Analysis-Project)
+- [Fundamentals Project](https://github.com/parth721272-ship-it/Excel-Fundamentals-Project)
 
-**Tools:** Power BI, Power Query
+### SQL
+- [Data Exploration](https://github.com/parth721272-ship-it/SQL-Data-Exploration)
+- [Data Transformation](https://github.com/parth721272-ship-it/SQL-Data-Transformation)
+- [University Course Management System](https://github.com/parth721272-ship-it/SQL-University-Course-Management-System)
+- [Student Performance Tracker](https://github.com/parth721272-ship-it/SQL-Student-Performance-Tracker)
 
-- Explores patient volume, admissions, hospital billing, medical conditions, and insurance information.
-- Includes patient detail and billing analysis pages.
+### Python
+- [Sales Data Analyzer](https://github.com/parth721272-ship-it/Python-Sales-Data-Analyzer)
+- [COVID-19 Data Analysis](https://github.com/parth721272-ship-it/Python-COVID-19-Data-Analysis)
+- [NumPy Data Analyzer](https://github.com/parth721272-ship-it/Python-NumPy-Data-Analyzer)
+- [Smart Expense Tracker](https://github.com/parth721272-ship-it/Python-Smart-Expense-Tracker)
+- [Data Analyzer](https://github.com/parth721272-ship-it/Python-Data-Analyzer)
+- [Personal Data Collector](https://github.com/parth721272-ship-it/Python-Personal-Data-Collector)
+- [Student Data Organizer](https://github.com/parth721272-ship-it/Python-Student-Data-Organizer)
+- [Employee Management System](https://github.com/parth721272-ship-it/Python-Employee-Management-System)
+- [Personal Journal](https://github.com/parth721272-ship-it/Python-Personal-Journal)
+- [Modules and Packages Toolkit](https://github.com/parth721272-ship-it/Python-Modules-and-Packages-Toolkit)
+- [Number Analysis](https://github.com/parth721272-ship-it/Python-Number-Analysis)
 
-### 3. [HR Analytics Dashboard](https://github.com/parth721272-ship-it/Power-BI-HR-Analytics)
+### Practical Assessments
+- [Practical Mock Exam 1](https://github.com/parth721272-ship-it/Practical-Mock-Exam-1)
+- [Practical Mock Exam 2](https://github.com/parth721272-ship-it/Practical-Mock-Exam-2)
+- [Practical Mock Exam 3](https://github.com/parth721272-ship-it/Practical-Mock-Exam-3)
 
-**Tools:** Power BI
-
-- Explores workforce information, employee attrition patterns, and compensation.
-- Includes workforce overview, attrition, and compensation report pages.
-
-### 4. [Regional Sales Analysis](https://github.com/parth721272-ship-it/Regional-Sales-Analysis)
-
-**Tools:** MySQL, Power BI
-
-- Analyzes 2025 sales records across four regions.
-- Includes SQL business questions and an interactive sales dashboard.
-
-### 5. [Sales Data Analyzer](https://github.com/parth721272-ship-it/Python-Sales-Data-Analyzer)
-
-**Tools:** Python, pandas, NumPy, Matplotlib, Seaborn
-
-- Demonstrates data exploration, cleaning, aggregation, statistical analysis, and visualization using a CSV dataset.
+---
 
 ## Professional Background
 
 **Avenue Supermarts Limited**
-
 - Junior Internal Audit Officer
-- GRN Office
+- GRN Officer
 
-Experience in business operations, inventory management, internal controls, reporting, and operational processes.
+Experience across business operations, inventory management, internal controls, and operational reporting.
 
-## Currently Learning
+---
 
-- Advanced SQL
-- Python for Data Analysis
-- Excel Analytics
-- Power BI Dashboard Development
-- Statistics for Data Analytics
+## Current Learning
 
-## Contact
+- Advanced SQL and query writing
+- Python for data analysis
+- Excel-based analytics and reporting
+- Power BI dashboard development
+- Statistics for data analytics
 
-- Email: Parth1999amisha@gmail.com
-- Location: Surat, Gujarat, India
+---
 
-## Career Goal
+## Connect
 
-To combine business operations experience with data analytics skills and transform data into clear, useful information that supports better business decisions.
+- **Email:** Parth1999amisha@gmail.com
+- **Location:** Surat, Gujarat, India
 
-**Learning every day. Analyzing data. Creating insights.**
+---
+
+**Career objective:** Apply analytical and business knowledge to turn data into clear, reliable information that supports better decisions.
