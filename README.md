@@ -35,31 +35,31 @@ I enjoy exploring data, identifying patterns, building interactive dashboards, a
 
 ## 📂 Featured Projects
 
-### 1. [Olist Brazilian E-Commerce Analysis](https://github.com/parth721272-ship-it/Ms_Power_bi-Project-3)
+### 1. [Olist Brazilian E-Commerce Analysis](https://github.com/parth721272-ship-it/Power-BI-Olist-Ecommerce-Analysis)
 **Tools:** Power BI, Power Query
 
 - Explores e-commerce sales, geographic patterns, payment methods, and customer reviews.
 - Presents the analysis across three interactive dashboard pages.
 
-### 2. [Hospital Patient Analytics Dashboard](https://github.com/parth721272-ship-it/Ms_Power_bi-Project-2)
+### 2. [Hospital Patient Analytics Dashboard](https://github.com/parth721272-ship-it/Power-BI-Hospital-Analytics)
 **Tools:** Power BI, Power Query
 
 - Explores patient volume, admissions, hospital billing, medical conditions, and insurance information.
 - Includes patient detail and billing analysis pages.
 
-### 3. [HR Analytics Dashboard](https://github.com/parth721272-ship-it/Ms_Power_bi-Project-4)
+### 3. [HR Analytics Dashboard](https://github.com/parth721272-ship-it/Power-BI-HR-Analytics)
 **Tools:** Power BI
 
 - Explores workforce information, employee attrition patterns, and compensation.
 - Includes workforce overview, attrition, and compensation report pages.
 
-### 4. [Regional Sales Analysis](https://github.com/parth721272-ship-it/Regional-Sales-Analysis---final-exam-)
+### 4. [Regional Sales Analysis](https://github.com/parth721272-ship-it/Regional-Sales-Analysis)
 **Tools:** MySQL, Power BI
 
 - Analyzes 2025 sales records across four regions.
 - Includes SQL business questions and an interactive sales dashboard.
 
-### 5. [Sales Data Analyzer](https://github.com/parth721272-ship-it/proj9)
+### 5. [Sales Data Analyzer](https://github.com/parth721272-ship-it/Python-Sales-Data-Analyzer)
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn
 
 - Demonstrates data exploration, cleaning, aggregation, statistical analysis, and visualization using a CSV dataset.
