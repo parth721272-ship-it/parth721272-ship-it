@@ -6,81 +6,63 @@
 
 I'm an aspiring Data Analyst with a background in Internal Audit, Inventory Management, and Business Operations.
 
-I enjoy working with data, discovering meaningful patterns, building interactive dashboards, and converting raw information into actionable business insights.
-
-Currently, I'm developing my analytical skills through practical projects and continuously learning new technologies in Data Analytics.
+I enjoy exploring data, identifying patterns, building interactive dashboards, and communicating business information through clear reports.
 
 ---
 
 ## 🚀 About Me
 
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 💼 Background in Internal Audit and Operational Management.
-- 📈 Building interactive dashboards using Power BI.
-- 🐍 Learning Python for data analysis and automation.
-- 🗄️ Developing SQL skills for data extraction and querying.
-- 📚 Currently pursuing a Data Analyst course.
-- 🎯 Goal: To build a career as a Data Analyst.
+- Interested in Data Analytics and Business Intelligence.
+- Background in internal audit and operational management.
+- Building practical projects with Power BI, Excel, SQL, and Python.
+- Focused on strengthening analytical thinking, data preparation, and reporting skills.
+- Career goal: grow into a Data Analyst role.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Data Visualization & BI**
-- Power BI
-- Power Query
-- Dashboard Development
-- Data Visualization
-
-**Data Analysis**
-- Microsoft Excel
-- Pivot Tables
-- VLOOKUP & XLOOKUP
-- Data Cleaning
-- Data Analysis
-
-**Programming & Database**
-- Python
-- SQL
-
-**Business Skills**
-- Reporting
-- Analytical Thinking
-- Problem Solving
-- Risk Analysis
-- Internal Controls
+| Area | Skills |
+|---|---|
+| Business Intelligence | Power BI, Power Query, dashboard design |
+| Spreadsheet Analysis | Microsoft Excel, PivotTables, formulas, data cleaning |
+| Programming | Python, pandas, NumPy |
+| Databases | SQL, MySQL |
+| Analysis | Exploratory data analysis, KPI reporting, data visualization |
+| Business | Reporting, operational analysis, internal controls |
 
 ---
 
 ## 📂 Featured Projects
 
-### 1. Flight Delay and Airline Performance Analysis
-**Tools:** Power BI
-
-- Analyzed flight-volume trends from 2019–2023.
-- Compared airline-wise cancellations and average departure delays.
-- Explored changes in airline operations during the COVID-19 period.
-
-### 2. Olist Brazilian E-Commerce Analysis
+### 1. [Olist Brazilian E-Commerce Analysis](https://github.com/parth721272-ship-it/Ms_Power_bi-Project-3)
 **Tools:** Power BI, Power Query
 
-- Analyzed e-commerce orders and delivery timelines.
-- Explored customer-review information.
-- Examined relationships between delivery performance and customer experience.
+- Explores e-commerce sales, geographic patterns, payment methods, and customer reviews.
+- Presents the analysis across three interactive dashboard pages.
 
-### 3. Dealer Sales Dashboard
+### 2. [Hospital Patient Analytics Dashboard](https://github.com/parth721272-ship-it/Ms_Power_bi-Project-2)
+**Tools:** Power BI, Power Query
+
+- Explores patient volume, admissions, hospital billing, medical conditions, and insurance information.
+- Includes patient detail and billing analysis pages.
+
+### 3. [HR Analytics Dashboard](https://github.com/parth721272-ship-it/Ms_Power_bi-Project-4)
 **Tools:** Power BI
 
-- Compared dealer-wise sales performance.
-- Analyzed monthly sales trends and KPIs.
-- Used drill-through analysis to explore individual dealer performance.
+- Explores workforce information, employee attrition patterns, and compensation.
+- Includes workforce overview, attrition, and compensation report pages.
 
-### 4. Student Performance Analysis
-**Tools:** Power BI, Excel
+### 4. [Regional Sales Analysis](https://github.com/parth721272-ship-it/Regional-Sales-Analysis---final-exam-)
+**Tools:** MySQL, Power BI
 
-- Analyzed student counts and score-based performance measures.
-- Created interactive report visuals.
-- Compared student performance information.
+- Analyzes 2025 sales records across four regions.
+- Includes SQL business questions and an interactive sales dashboard.
+
+### 5. [Sales Data Analyzer](https://github.com/parth721272-ship-it/proj9)
+**Tools:** Python, pandas, NumPy, Matplotlib, Seaborn
+
+- Demonstrates data exploration, cleaning, aggregation, statistical analysis, and visualization using a CSV dataset.
 
 ---
 
@@ -91,7 +73,7 @@ Currently, I'm developing my analytical skills through practical projects and co
 - Junior Internal Audit Officer
 - GRN Officer
 
-My professional experience has helped me develop an understanding of business operations, inventory management, internal controls, reporting, and operational analysis.
+Experience in business operations, inventory management, internal controls, reporting, and operational processes.
 
 ---
 
@@ -105,15 +87,15 @@ My professional experience has helped me develop an understanding of business op
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
-- 📧 Email: Parth1999amisha@gmail.com
-- 📍 Location: Surat, Gujarat, India
+- Email: Parth1999amisha@gmail.com
+- Location: Surat, Gujarat, India
 
 ---
 
-### 💡 My Goal
+### 💡 Career Goal
 
-To combine my business operations experience with data analytics skills and transform data into meaningful insights that support better business decisions.
+To combine business operations experience with data analytics skills and turn data into clear, useful information that supports better business decisions.
 
-**"Learning every day. Analyzing data. Creating insights."**
+**Learning every day. Analyzing data. Creating insights.**
