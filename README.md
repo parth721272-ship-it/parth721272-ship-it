@@ -1,104 +1,119 @@
-Parth Patel | Aspiring Data Analyst
-Surat, Gujarat, India
-Email: Parth1999amisha@gmail.com
-About Me
-I am an aspiring Data Analyst with professional experience in internal
-audit, operational controls, inventory management, reporting, and
-business-process review. My background has helped me develop skills in
-reviewing operational information, identifying control gaps, tracking
-trends, and communicating findings.
+# Hi, I'm Parth Patel! 👋
 
-I am developing my data analytics skills through practical projects
-using Power BI, Power Query, Microsoft Excel, Python, and SQL. I am
-interested in turning data into clear reports and useful business
-insights.
-Technical Skills
-- Data visualization & BI: Power BI, Power Query, dashboards, data
-  visualization
-- Spreadsheets: Microsoft Excel, Pivot Tables, VLOOKUP, XLOOKUP,
-  Excel functions
-- Programming & databases: Python, SQL
-- Analytics: Data cleaning, data analysis, reporting, trend
-  analysis
-- Business skills: Analytical thinking, problem solving, risk
-  analysis, internal controls
-Projects
-1. Flight Delay and Airline Performance Analysis
-Tools: Power BI
+### Aspiring Data Analyst | Power BI | Excel | SQL | Python
 
-Objective: Explore flight-volume trends and compare airline
-operational performance.
+📍 Surat, Gujarat, India
 
-Work performed: - Analyzed monthly flight-volume trends from 2019 to
-2023. - Compared airline-wise cancellations and average departure
-delays. - Used report visuals to review changes in flight activity and
-operational performance.
+I'm an aspiring Data Analyst with a background in Internal Audit, Inventory Management, and Business Operations.
 
-Key takeaway: Flight activity changed significantly during the
-COVID-19 period. Cancellation and delay measures provide additional ways
-to examine airline operational disruption.
-2. Olist Brazilian E-Commerce Analysis
-Tools: Power BI, Power Query
+I enjoy working with data, discovering meaningful patterns, building interactive dashboards, and converting raw information into actionable business insights.
 
-Objective: Examine e-commerce order trends, delivery timelines, and
-customer-review information.
+Currently, I'm developing my analytical skills through practical projects and continuously learning new technologies in Data Analytics.
 
-Work performed: - Explored order trends and delivery-performance
-information. - Reviewed customer-review measures alongside fulfilment
-information. - Worked with a multi-table dataset to bring related
-business measures into the report.
+---
 
-Key takeaway: Delivery performance and customer feedback offer
-complementary perspectives when evaluating the overall order experience.
-3. Dealer Sales Dashboard
-Tools: Power BI
+## 🚀 About Me
 
-Objective: Compare dealer-level sales performance and monitor
-monthly sales trends.
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 💼 Background in Internal Audit and Operational Management.
+- 📈 Building interactive dashboards using Power BI.
+- 🐍 Learning Python for data analysis and automation.
+- 🗄️ Developing SQL skills for data extraction and querying.
+- 📚 Currently pursuing a Data Analyst course.
+- 🎯 Goal: To build a career as a Data Analyst.
 
-Work performed: - Compared sales performance across dealers. -
-Reviewed monthly sales trends, KPIs, and order-level details. - Used
-dealer drill-through to investigate individual dealer performance.
+---
 
-Key takeaway: Dealer-level comparisons make sales trends and
-performance differences easier to identify and monitor.
-4. Student Performance Analysis
-Tools: Power BI, Microsoft Excel
+## 🛠️ Technical Skills
 
-Objective: Summarize student counts and score-based performance
-measures.
+**Data Visualization & BI**
+- Power BI
+- Power Query
+- Dashboard Development
+- Data Visualization
 
-Work performed: - Analyzed student counts and score-related
-measures. - Compared performance information through interactive report
-visuals. - Organized key measures to make the dataset easier to review.
+**Data Analysis**
+- Microsoft Excel
+- Pivot Tables
+- VLOOKUP & XLOOKUP
+- Data Cleaning
+- Data Analysis
 
-Key takeaway: A consolidated view of student counts and score
-measures supports clearer comparisons and helps identify areas for
-further review.
-Professional Experience
-Avenue Supermarts Limited - Junior Internal Audit Officer |
-October 2024 -- 2026 - Reviewed operational processes and audit
-findings to identify control gaps, compliance issues, and improvement
-opportunities. - Prepared audit reports and summarized findings for
-management review. - Reviewed supporting documents and coordinated with
-teams on business risks and corrective actions.
-- GRN Officer | August 2021 -- October 2024
-  - Maintained inventory-related records in SAP and supported stock
-    data management.
-  - Prepared daily incoming-inventory summaries and operational
-    reports.
-  - Reviewed inventory-related activities and maintained
-    price-change documentation.
-Education
-- R & W Institute --- Data Analyst Course (Currently pursuing)
-- GEC, Patan --- B.E. / Electronics & Communication, 7.77 CGPA
-  (March 2017 -- March 2020)
-- MMP High School --- 12th Standard
-- Vidhyakunj School --- 10th Standard
-Career Objective
-I am looking to grow in a Data Analyst role where I can combine my
-operational and audit experience with data analysis, reporting, and
-visualization skills to support informed business decisions.
-Contact
-- Email: Parth1999amisha@gmail.com
-- Location: Surat, Gujarat, India
+**Programming & Database**
+- Python
+- SQL
+
+**Business Skills**
+- Reporting
+- Analytical Thinking
+- Problem Solving
+- Risk Analysis
+- Internal Controls
+
+---
+
+## 📂 Featured Projects
+
+### 1. Flight Delay and Airline Performance Analysis
+**Tools:** Power BI
+
+- Analyzed flight-volume trends from 2019–2023.
+- Compared airline-wise cancellations and average departure delays.
+- Explored changes in airline operations during the COVID-19 period.
+
+### 2. Olist Brazilian E-Commerce Analysis
+**Tools:** Power BI, Power Query
+
+- Analyzed e-commerce orders and delivery timelines.
+- Explored customer-review information.
+- Examined relationships between delivery performance and customer experience.
+
+### 3. Dealer Sales Dashboard
+**Tools:** Power BI
+
+- Compared dealer-wise sales performance.
+- Analyzed monthly sales trends and KPIs.
+- Used drill-through analysis to explore individual dealer performance.
+
+### 4. Student Performance Analysis
+**Tools:** Power BI, Excel
+
+- Analyzed student counts and score-based performance measures.
+- Created interactive report visuals.
+- Compared student performance information.
+
+---
+
+## 💼 Professional Background
+
+**Avenue Supermarts Limited**
+
+- Junior Internal Audit Officer
+- GRN Officer
+
+My professional experience has helped me develop an understanding of business operations, inventory management, internal controls, reporting, and operational analysis.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Excel Analytics
+- Power BI Dashboard Development
+- Statistics for Data Analytics
+
+---
+
+## 📫 Connect With Me
+
+- 📧 Email: Parth1999amisha@gmail.com
+- 📍 Location: Surat, Gujarat, India
+
+---
+
+### 💡 My Goal
+
+To combine my business operations experience with data analytics skills and transform data into meaningful insights that support better business decisions.
+
+**"Learning every day. Analyzing data. Creating insights."**
